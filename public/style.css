@@ -1,0 +1,35 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f7f7f7;
+color: #222;
+}
+.container {
+max-width: 900px;
+margin: 0 auto;
+padding: 24px;
+}
+.cover {
+width: 100%;
+max-height: 320px;
+object-fit: cover;
+border-radius: 16px;
+margin-bottom: 24px;
+}
+h1 {
+font-size: 40px;
+margin-bottom: 8px;}
+.subtitle {
+color: #666;
+margin-bottom: 24px;
+}
+.card {
+background: white;
+border-radius: 16px;
+padding: 20px;
+margin-bottom: 16px;
+box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+h2 {
+margin-top: 0;
+}
